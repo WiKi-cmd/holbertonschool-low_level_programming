@@ -1,5 +1,5 @@
-#ifndef "hash_tables_h"
-#define "hash_tables_h"
+#ifndef hash_tables_h
+#define hash_tables_h
 
 #include <stdio.h>
 #include <stdlib.h>
