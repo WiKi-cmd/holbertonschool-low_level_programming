@@ -99,7 +99,7 @@ int store_delete(store_t *st, const char *id, session_t **out)
 
 	return 0;
 }
-
+/*Store destroy s'assure de la suppression de chaque session avant de supprimer le store*/
 void store_destroy(store_t *st)
 {
 	node_t *cur, *next;
